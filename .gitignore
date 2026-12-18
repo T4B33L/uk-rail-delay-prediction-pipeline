@@ -1,0 +1,11 @@
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+.env
+*.jar
+*.log
+data/*.csv
+results/codecarbon.csv
+models/random_forest_model.joblib
+results/
